@@ -1,21 +1,81 @@
-# HeimanHomeHub Releases
+# HeimanHomeHub
 
-海曼空间智能 HeimanHomeHub（macOS 桌面端）的**二进制发布仓库**。本仓库不包含源代码。
+**Heiman Space Intelligence · Smart Home Desktop Hub for macOS**
 
-## 下载
-进入 `releases/<版本>/` 目录，下载对应平台的安装包：
+[English](README.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [Español](README.es.md) | [Italiano](README.it.md) | [Português](README.pt.md) | [Nederlands](README.nl.md) | [Svenska](README.sv.md) | [العربية](README.ar.md)
 
-| 文件 | 说明 |
+HeimanHomeHub brings the full Heiman Smart Home experience to your Mac: live device control, security arming, scenes & automations, a 3D floor plan and home insights — all in one native glass-styled desktop hub, always at your side in the menu bar.
+
+> This repository hosts **binary releases only** (no source code).
+
+## ✨ Highlights
+
+- **Home dashboard** — four-pole ambient light field, live device cards, guard status, quick scenes and weather in one glass panel
+- **Device control** — real product images, per-category parameter controls (dual-thumb sliders, color wheels, one-tap actions), device sharing and firmware OTA
+- **Security center** — Home / Away / Sleep arming with one tap, per-mode trigger devices, entry delay & bell settings, scheduled & automatic arming rules, tamper health matrix and full arming logs
+- **Scenes & automations** — visual editor for device conditions, time points, time ranges, delays and notifications, synced with the mobile app
+- **3D floor plan** — cloud-synced 3D home with 2D editing, day/night views and real device binding
+- **Home insights** — AI daily brief and annual home report (security score, environment, device usage, scenes, energy)
+- **Desktop widgets** — floating glass widgets for devices, guard, scenes, metrics, weather, alerts, daily brief and annual report
+- **10 languages** — English, 简体中文, Deutsch, Français, Español, Italiano, Português, Nederlands, Svenska, العربية
+- **Security** — AES-128-CBC login transport, AES-256-GCM token storage, per-family MQTT event isolation
+
+## 📸 Screenshots
+
+| Home | Devices |
 |---|---|
-| `HeimanHomeHub-<版本>-osx-arm64.dmg` | 推荐安装方式：打开后将 App 拖入 Applications |
-| `HeimanHomeHub-<版本>-osx-arm64.zip` | 免安装压缩包，解压即用 |
-| `SHA256SUMS.txt` | 校验文件：`shasum -a 256 -c SHA256SUMS.txt` |
-| `RELEASE-NOTES-<版本>.md` | 版本更新摘要 |
+| ![Home](docs/screenshots/home.png) | ![Devices](docs/screenshots/devices.png) |
 
-## 系统要求
-- macOS 12+，Apple Silicon（osx-arm64）原生
-- 首次打开如提示「无法验证开发者」：右键 App → 打开（ad-hoc 签名，未做公证）
+| Security | Scenes |
+|---|---|
+| ![Security](docs/screenshots/security.png) | ![Scenes](docs/screenshots/scenes.png) |
 
-## 许可
-- 本软件为二进制分发；随包附 `THIRD-PARTY-NOTICES.md` 与 `Licenses/`（第三方组件版权与许可声明）。
-- 海曼 / Heiman 名称与 Logo 为相应权利人商标，未随本软件授权。
+| Dashboard | 3D Floor Plan |
+|---|---|
+| ![Dashboard](docs/screenshots/dashboard.png) | ![3D Floor Plan](docs/screenshots/floorplan-3d.png) |
+
+| Device Drawer | Daily Brief |
+|---|---|
+| ![Device Drawer](docs/screenshots/device-drawer.png) | ![Daily Brief](docs/screenshots/daily-brief.png) |
+
+| Annual Report | Scenes (Dark) |
+|---|---|
+| ![Annual Report](docs/screenshots/annual-report.png) | ![Scenes Dark](docs/screenshots/scenes-dark.png) |
+
+## 📥 Download
+
+Grab the latest build from [Releases](https://github.com/heimanhome/HeimanHomeHub/releases):
+
+| File | Purpose |
+|---|---|
+| `HeimanHomeHub-<version>-osx-arm64.dmg` | Recommended — open and drag **HeimanHomeHub** into **Applications** |
+| `HeimanHomeHub-<version>-osx-arm64.zip` | Portable — unzip and run |
+| `SHA256SUMS.txt` | Checksums — verify with `shasum -a 256 -c SHA256SUMS.txt` |
+
+## 🖥 Requirements
+
+- macOS 12 or later, Apple Silicon (native osx-arm64)
+- A Heiman Smart Home App account (phone number or e-mail)
+- First launch: if macOS reports an unidentified developer, right-click the app → **Open** (ad-hoc signature, not notarized)
+
+## 🚀 Getting Started
+
+1. Download and install (see above).
+2. Launch HeimanHomeHub from Applications — it lives in your **menu bar**.
+3. Sign in with your Heiman Smart Home account. Homes, devices, scenes and security modes sync automatically.
+4. Optional: open **Settings → Desktop widgets** to pin glass widgets to your desktop, and set global shortcuts.
+
+## 🔒 Privacy & Security
+
+- Credentials are encrypted locally (`AES-256-GCM`); nothing is uploaded to third parties.
+- MQTT events from other households or removed devices are ignored — alerts always belong to your selected home.
+- The daily brief and annual report are visible to family members only.
+
+## 📄 License
+
+Binary-only distribution. Third-party components (Noto Sans SC — OFL, Lucide icons — ISC, Three.js — MIT, and NuGet MIT packages) are distributed under their original licenses; see `THIRD-PARTY-NOTICES.md` and `Licenses/` inside the app bundle. See [LICENSE](LICENSE) for distribution terms.
+
+**Heiman / heySmart names and logos are trademarks of their respective owners and are not licensed through this software.**
+
+---
+© 2026 HeimanHomeHub Contributors
