@@ -1,0 +1,2 @@
+d1f61cbe2dc6b1ec03e3e7f4b378cfdfdc22dbe04a221acd77deea4ee1ab373f  HeimanHomeHub-1.0.0-osx-arm64.zip
+dcd729eaee45d52dc5dc9c59994031d2b1d3ef264a58222031d11183fc58db6d  HeimanHomeHub-1.0.0-osx-arm64.dmg

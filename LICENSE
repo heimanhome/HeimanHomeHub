@@ -1,0 +1,15 @@
+HeimanHomeHub 二进制分发许可说明
+================================
+
+本仓库仅包含 HeimanHomeHub 的编译产物（二进制分发），不包含源代码。
+
+1. 随安装包分发的第三方组件（Noto Sans SC 字体 OFL、Lucide 图标 ISC、
+   Three.js MIT 及 NuGet MIT 组件）的版权与许可文本见安装包内
+   THIRD-PARTY-NOTICES.md 与 Licenses/ 目录，按其原始许可条款分发。
+2. 「海曼」「Heiman」「heySmart」名称与相关 Logo 为相应权利人的商标，
+   未随本软件授予任何商标使用权；任何人不得使用上述标识暗示官方出品。
+3. 本软件按「现状」提供，不附带任何明示或默示的担保。使用风险由使用者自行承担。
+4. 除上述第三方组件各自许可外，本仓库二进制产物的其余权利归
+   HeimanHomeHub Contributors 所有；未经授权不得用于商业再分发或移除本声明。
+
+© 2026 HeimanHomeHub Contributors
